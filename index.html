@@ -1,20 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beta Redirect</title>
-    <script>
-        // Show alert on page load
-        window.onload = function() {
-            alert("THIS IS A BETA\nEXPECT BUGS!!!");
-            // Redirect after alert
-            window.location.href = 'https://nodeprxy123.username-pass.repl.co/main/index';
-        }
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beta Proxy Viewer</title>
+<style>
+    body, html {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+    }
+    iframe {
+        border: none;
+        width: 100%;
+        height: 100%;
+    }
+</style>
+<script>
+window.onload = function() {
+    alert("THIS IS A BETA\nEXPECT BUGS!!!");
+};
+</script>
 </head>
 <body>
-    <h1>Redirecting...</h1>
-    <p>If you are not redirected automatically, <a href="https://nodeprxy123.username-pass.repl.co/main/index">click here</a>.</p>
+    <!-- iframe loading your proxy -->
+    <iframe src="https://nodeprxy123.username-pass.repl.co/main/index" title="Beta Proxy"></iframe>
+
+    <!-- Optional: experimental x-frame tag (not standard, placeholder) -->
+    <x-frame src="https://nodeprxy123.username-pass.repl.co/main/index" style="width:0;height:0;display:none;"></x-frame>
 </body>
 </html>
+
